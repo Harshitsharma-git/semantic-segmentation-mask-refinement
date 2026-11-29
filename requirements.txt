@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python
+pillow
+scipy
+tqdm
+matplotlib
+pycocotools
+torch
+# SAM 2: pip install -e . inside a clone of https://github.com/facebookresearch/sam2
+# SAM (ViT-H, notebook 01): pip install git+https://github.com/facebookresearch/segment-anything.git

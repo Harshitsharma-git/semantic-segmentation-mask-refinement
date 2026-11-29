@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Credentials (never commit)
+kaggle.json
+*.pem
+secrets.*
+
+# Large artefacts: datasets, weights, archives
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar.gz
+data/
+datasets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lab data is private: never commit images, masks, overlays or exports
+*.jpg
+*.jpeg
+!figures/*.png
+masks/
+refined_masks/
+semantic_masks/
+new_semantic_masks/
+overlays/
+*.coco.json
+tasks.json
+checkpoints/
+sam2/
+mask_comparison_stats.csv
+summary.txt
